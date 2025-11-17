@@ -1,0 +1,46 @@
+/* jlcss - para fondo de pantall
+----------------------------------- */
+div#diacurso{
+position: absolute;
+/*left: 15px;*/
+top: 175px;
+left: 15px;
+
+float:left;
+opacity: 0.4;
+}
+
+div#mescurso{
+position: absolute;
+/*left: 15px;*/
+/*top: 590px;*/
+float:right;
+top: 151px;
+right: 3px;
+/*opacity: 0.4;*/
+}
+
+div#anocurso{
+position: absolute;
+    top: 275px;
+float:right;
+right: 35px;
+/*opacity: 0.4;*/
+}
+
+div#reloj{
+position: absolute;
+left: 15px;
+top: 325px;
+float:left;
+/*opacity: 0.5;*/
+}
+
+div#credits{
+clear:both;
+}
+
+div#page2{
+opacity: 0.2;
+}
+    
